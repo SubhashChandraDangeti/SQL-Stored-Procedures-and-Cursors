@@ -188,6 +188,6 @@ DELIMITER ;
 
 ### Git Repository
 
-Git Repository Link: https://github.com/Yogesh-Narasimha/SQL-Stored-Procedures-and-Cursors
+Git Repository Link: https://github.com/SubhashChandraDangeti/SQL-Stored-Procedures-and-Cursors
 ```
 ```
